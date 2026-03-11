@@ -1,0 +1,26 @@
+<annotation>
+	<folder>images</folder>
+	<filename>my_A.jpeg</filename>
+	<path>D:\Documents\sign_language_project\custom_annotated\images\my_A.jpeg</path>
+	<source>
+		<database>Unknown</database>
+	</source>
+	<size>
+		<width>960</width>
+		<height>1280</height>
+		<depth>3</depth>
+	</size>
+	<segmented>0</segmented>
+	<object>
+		<name>A</name>
+		<pose>Unspecified</pose>
+		<truncated>0</truncated>
+		<difficult>0</difficult>
+		<bndbox>
+			<xmin>238</xmin>
+			<ymin>450</ymin>
+			<xmax>735</xmax>
+			<ymax>986</ymax>
+		</bndbox>
+	</object>
+</annotation>

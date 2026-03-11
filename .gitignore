@@ -1,0 +1,11 @@
+﻿.venv/
+__pycache__/
+.ipynb_checkpoints/
+*.pyc
+*.pyo
+*.pyd
+Thumbs.db
+.DS_Store
+dataset.zip
+*.mp4
+best_model.pth
