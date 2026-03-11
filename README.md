@@ -1,5 +1,3 @@
-<<<<<<< HEAD
-<<<<<<< HEAD
 # Sign Language Detection — Faster R-CNN (PyTorch)
 
 A complete object detection system for ASL English alphabet recognition using Faster R-CNN with ResNet-50 FPN backbone.
@@ -89,14 +87,8 @@ python app.py
 Annotation is the most critical step in any detection pipeline.
 Quality bounding box labels directly determine model performance.
 Tool used: **LabelImg** (Pascal VOC XML format)
-At least 3 images were manually annotated to demonstrate the process.
-=======
-# Sign-language-detection
->>>>>>> e6b1a94da2db17a224029968d7487b4601725d28
-=======
-# Sign Language Detection Project
+At least 5 images were manually annotated to demonstrate the process.
 
-This project implements a custom Sign Language Detection system for English alphabet signs using Faster R-CNN in PyTorch.
 
 ## Contents
 
@@ -121,4 +113,3 @@ This project implements a custom Sign Language Detection system for English alph
 ## Notes
 
 The trained checkpoint `best_model.pth` may be kept outside GitHub if file size exceeds GitHub limits.
->>>>>>> 79674f6149e514d5c6c147be58c012c078911ede
